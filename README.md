@@ -5,7 +5,7 @@ All active development happens internally. In addition to this website, the sour
 👉 **Public mirror:**
 [Palace4Software on CodeBerg](https://codeberg.org/Palace4Software)
 
-🌐 **Our Official Website:**
+🌐 **Official Website:**
 [Visit Palace4Software](https://palace4software.eu)
 
 ## ℹ️ Why CodeBerg?
